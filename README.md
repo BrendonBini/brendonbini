@@ -1,7 +1,5 @@
 # Hi, I'm Brendon 👋
 
-🇧🇷 [Leia em português](https://github.com/BrendonBini/BrendonBini/blob/main/README.pt-BR.md)
-
 I've worked in IT since 2015, when I was building and fixing computers. Today I run the infrastructure of a company with 80 users and build internal systems that replace spreadsheets and manual work.
 
 ## What I do
